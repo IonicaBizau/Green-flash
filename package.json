@@ -1,6 +1,6 @@
 {
   "name": "green-flash-simulation-app",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "A simulation of green flash phenomenon created in HTML, CSS and JavaScript.",
   "main": "lib/index.js",
   "scripts": {
